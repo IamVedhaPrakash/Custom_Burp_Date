@@ -129,7 +129,7 @@ Modifying HTTP response headers may affect application behavior, caching, date v
 
 ## Author
 
-Security Research / VAPT Community
+Vedha Prakash
 
 ## License
 
